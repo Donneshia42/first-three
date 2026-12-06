@@ -1,6 +1,6 @@
 // Storage: uses Postgres (Neon) when DATABASE_URL is set, otherwise Vercel Blob (private) as a fallback.
 import { neon } from "@neondatabase/serverless";
-import { put, list, get } from "@vercel/blob";
+import { put, list, get, del } from "@vercel/blob";
 
 export const TABLES = ["submissions", "signups", "searches", "pageviews", "sponsor_inquiries", "sponsor_weeks", "sponsor_clicks", "errors"] as const;
 export type TableName = (typeof TABLES)[number];
@@ -124,4 +124,11 @@ export async function logError(where: string, err: unknown, extra: Record<string
     console.error(`[error] ${where}:`, message);
     await insert("errors", { where, message: message.slice(0, 500), ...extra });
   } catch (e) { console.error("logError failed", e); }
+}
+
+export async function remove(table: TableName, id: string) {
+  if (sql) { await ensureSchema(); await sql.query(`delete from ${table} where id = $1`, [id]); return true; }
+  if (backend !== "blob") return false;
+  await del(`db/${table}/${id}.json`);
+  return true;
 }

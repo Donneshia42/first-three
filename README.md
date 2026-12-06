@@ -12,6 +12,7 @@ Free tool for small business owners: pick your business type + the apps you alre
 - `GET /api/admin/stats?days=30` pageviews, signups, submissions, clicks, errors
 - `GET /api/admin/searches` zero-result searches
 - `GET|POST /api/admin/sponsors` list / create sponsor week `{name,url,tagline,cta,start,end,price}`
+- `POST /api/admin/delete` `{table,id}` delete spam/test rows
 - `POST /api/admin/seed` copy data/*.json into Postgres tables (Postgres only)
 
 `/go/<slug>` redirects to a tool (affiliate link if any) or an active sponsor and logs the click.
