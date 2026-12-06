@@ -1,0 +1,74 @@
+[
+ {
+  "key": "quickbooks",
+  "name": "QuickBooks"
+ },
+ {
+  "key": "shopify",
+  "name": "Shopify"
+ },
+ {
+  "key": "google",
+  "name": "Google Workspace"
+ },
+ {
+  "key": "microsoft",
+  "name": "Microsoft 365"
+ },
+ {
+  "key": "gohighlevel",
+  "name": "GoHighLevel"
+ },
+ {
+  "key": "square",
+  "name": "Square"
+ },
+ {
+  "key": "canva",
+  "name": "Canva"
+ },
+ {
+  "key": "mailchimp",
+  "name": "Mailchimp"
+ },
+ {
+  "key": "hubspot",
+  "name": "HubSpot"
+ },
+ {
+  "key": "wix",
+  "name": "Wix"
+ },
+ {
+  "key": "squarespace",
+  "name": "Squarespace"
+ },
+ {
+  "key": "zoom",
+  "name": "Zoom"
+ },
+ {
+  "key": "xero",
+  "name": "Xero"
+ },
+ {
+  "key": "notion",
+  "name": "Notion"
+ },
+ {
+  "key": "slack",
+  "name": "Slack"
+ },
+ {
+  "key": "jobber",
+  "name": "Jobber"
+ },
+ {
+  "key": "housecallpro",
+  "name": "Housecall Pro"
+ },
+ {
+  "key": "toast",
+  "name": "Toast"
+ }
+]

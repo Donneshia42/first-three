@@ -1,0 +1,302 @@
+[
+ {
+  "id": "quickbooks-1",
+  "app": "quickbooks",
+  "name": "Accounting AI",
+  "what": "Categorizes and matches bank transactions, groups ones that are ready to post, and can auto-post payroll and Bill Pay matches.",
+  "plan": "Included with QuickBooks Online Essentials, Plus and Advanced",
+  "source": "https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/accounting-agent-features/L6pl9rv94_US_en_US",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "quickbooks-2",
+  "app": "quickbooks",
+  "name": "Payments AI",
+  "what": "Drafts customer reminders and finds ways to get invoices paid in full and faster.",
+  "plan": "Depends on plan",
+  "source": "https://quickbooks.intuit.com/payments-agent/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "quickbooks-3",
+  "app": "quickbooks",
+  "name": "Business Tax AI",
+  "what": "Builds a list of possibly overlooked deductions based on your industry and books.",
+  "plan": "Depends on plan",
+  "source": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/overview-agents-quickbooks-online/L9irCAtK4_US_en_US",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "quickbooks-4",
+  "app": "quickbooks",
+  "name": "AI-powered reconciliation",
+  "what": "Points out likely issues when you reconcile bank accounts and explains how to fix them.",
+  "plan": "QuickBooks Online Plus and Advanced",
+  "source": "https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/accounting-agent-features/L6pl9rv94_US_en_US",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "shopify-5",
+  "app": "shopify",
+  "name": "Sidekick",
+  "what": "AI commerce assistant that helps build your store and grow sales from inside Shopify admin.",
+  "plan": "Included with Shopify",
+  "source": "https://www.shopify.com/sidekick",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "google-6",
+  "app": "google",
+  "name": "Gemini in Gmail (Help me write)",
+  "what": "Drafts new emails and rewrites your drafts for tone and length.",
+  "plan": "Eligible Google Workspace editions or Google AI plans",
+  "source": "https://support.google.com/mail/answer/13955415",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "google-7",
+  "app": "google",
+  "name": "Take notes for me (Google Meet)",
+  "what": "Gemini takes meeting notes in Meet and saves them to Docs.",
+  "plan": "Eligible Google Workspace editions or Google AI plans",
+  "source": "https://support.google.com/meet/answer/14754931",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "google-8",
+  "app": "google",
+  "name": "Gemini in Docs, Sheets and more",
+  "what": "Generative AI built into Gmail, Docs, Sheets and other Workspace apps.",
+  "plan": "Google Workspace business plans",
+  "source": "https://workspace.google.com/solutions/ai/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "google-9",
+  "app": "google",
+  "name": "NotebookLM",
+  "what": "Ask questions grounded in your own uploaded docs and get summaries.",
+  "plan": "Free; more with Google AI plans",
+  "source": "https://notebooklm.google/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "microsoft-10",
+  "app": "microsoft",
+  "name": "Copilot Chat",
+  "what": "AI chat for work that Microsoft 365 business users can use; the full Microsoft 365 Copilot add-on works inside Word, Excel, Outlook and Teams.",
+  "plan": "Copilot Chat with eligible plans; Microsoft 365 Copilot is paid",
+  "source": "https://www.microsoft.com/en-us/copilot/solutions/business",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "gohighlevel-11",
+  "app": "gohighlevel",
+  "name": "Conversation AI",
+  "what": "AI chatbot that answers leads, handles support questions and books appointments across chat channels.",
+  "plan": "Available in HighLevel; usage-based pricing may apply",
+  "source": "https://www.gohighlevel.com/conversation-ai",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "gohighlevel-12",
+  "app": "gohighlevel",
+  "name": "Voice AI",
+  "what": "AI receptionist that answers calls and books appointments.",
+  "plan": "Available in HighLevel; usage-based pricing may apply",
+  "source": "https://www.gohighlevel.com/voice-ai",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "gohighlevel-13",
+  "app": "gohighlevel",
+  "name": "HighLevel AI suite",
+  "what": "AI that builds, writes, responds and automates across your HighLevel account.",
+  "plan": "Varies by feature",
+  "source": "https://www.gohighlevel.com/ai",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "square-14",
+  "app": "square",
+  "name": "Squaremates",
+  "what": "An AI business partner built into Square that helps you understand what's happening in your business and act on it.",
+  "plan": "Included with Square (check availability)",
+  "source": "https://squareup.com/us/en/squaremates",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "canva-15",
+  "app": "canva",
+  "name": "Canva AI",
+  "what": "Generate designs from a prompt, starting from templates, past designs or your Brand Kit.",
+  "plan": "Free and paid plans; limits vary",
+  "source": "https://www.canva.com/canva-ai/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "canva-16",
+  "app": "canva",
+  "name": "Magic Write",
+  "what": "AI text generator for captions, flyers and docs inside Canva.",
+  "plan": "Free and paid plans; limits vary",
+  "source": "https://www.canva.com/magic-write/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "mailchimp-17",
+  "app": "mailchimp",
+  "name": "Write with AI",
+  "what": "Drafts and edits campaign copy in the email editor in your brand voice.",
+  "plan": "Standard plan or higher (beta, select countries)",
+  "source": "https://mailchimp.com/help/write-with-ai/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "mailchimp-18",
+  "app": "mailchimp",
+  "name": "Analytics AI and send-time optimization",
+  "what": "Explains which campaigns drive revenue and recommends the best send times.",
+  "plan": "Standard and Premium plans",
+  "source": "https://mailchimp.com/solutions/ai-tools/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "hubspot-19",
+  "app": "hubspot",
+  "name": "Agent Hub",
+  "what": "Run AI agents for marketing, sales and customer service on your HubSpot CRM data.",
+  "plan": "Varies by HubSpot plan",
+  "source": "https://www.hubspot.com/products/artificial-intelligence",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "wix-20",
+  "app": "wix",
+  "name": "AI website builder + Aria",
+  "what": "Describe your business to generate a site, then edit with Aria, Wix's built-in AI agent.",
+  "plan": "Free to start; Premium for custom domain",
+  "source": "https://www.wix.com/ai-website-builder",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "squarespace-21",
+  "app": "squarespace",
+  "name": "Blueprint AI",
+  "what": "Answer questions about your business and get a multi-page site with starter content and imagery.",
+  "plan": "Squarespace plans",
+  "source": "https://www.squarespace.com/blog/blueprint-ai-website-builder",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "zoom-22",
+  "app": "zoom",
+  "name": "ZoomMate",
+  "what": "Zoom's AI teammate that analyzes and acts on your conversations, like summaries and follow-ups.",
+  "plan": "Varies by Zoom plan",
+  "source": "https://www.zoom.com/en/products/ai-assistant/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "xero-23",
+  "app": "xero",
+  "name": "JAX (Just Ask Xero)",
+  "what": "AI business companion inside Xero for questions and everyday bookkeeping tasks.",
+  "plan": "Check Xero plan",
+  "source": "https://www.xero.com/us/ai-in-accounting/jax/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "notion-24",
+  "app": "notion",
+  "name": "Notion AI",
+  "what": "Search, generate, analyze and chat right inside your Notion workspace.",
+  "plan": "Varies by Notion plan",
+  "source": "https://www.notion.com/product/ai",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "slack-25",
+  "app": "slack",
+  "name": "Slack AI",
+  "what": "Summarizes channels and threads, searches files, takes huddle notes and translates.",
+  "plan": "Varies by Slack plan",
+  "source": "https://slack.com/features/ai",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "jobber-26",
+  "app": "jobber",
+  "name": "Jobber Receptionist",
+  "what": "Answers calls and texts 24/7, books work and takes requests.",
+  "plan": "Jobber add-on (check pricing)",
+  "source": "https://www.getjobber.com/features/ai-receptionist/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "housecallpro-27",
+  "app": "housecallpro",
+  "name": "CSR AI",
+  "what": "24/7 AI customer service rep that answers calls, books jobs and captures leads.",
+  "plan": "Housecall Pro feature (check pricing)",
+  "source": "https://www.housecallpro.com/features/ai-team/csr-ai/",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "toast-28",
+  "app": "toast",
+  "name": "Toast IQ",
+  "what": "AI assistant built into Toast POS: ask about sales, labor and menu, then take action with your approval.",
+  "plan": "Included with Toast POS at no extra cost",
+  "source": "https://pos.toasttab.com/products/toast-iq",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "toast-29",
+  "app": "toast",
+  "name": "AI-powered restaurant website",
+  "what": "Auto-generates a mobile-friendly site that syncs menus and prices with your POS.",
+  "plan": "Toast Websites",
+  "source": "https://pos.toasttab.com/products/websites",
+  "verified": "2026-12-06",
+  "status": "live"
+ },
+ {
+  "id": "squarespace-30",
+  "app": "squarespace",
+  "name": "Design Intelligence",
+  "what": "Squarespace's suite of generative AI design and content tools.",
+  "plan": "Squarespace plans",
+  "source": "https://www.squarespace.com/design-intelligence",
+  "verified": "2026-12-06",
+  "status": "live"
+ }
+]

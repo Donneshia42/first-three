@@ -1,0 +1,321 @@
+[
+ {
+  "slug": "salons",
+  "name": "Salons & barbers",
+  "plural": "salon owners",
+  "intro": "You live on the phone and Instagram. Start by catching every missed call and DM, then make posting easy.",
+  "slots": [
+   {
+    "job": "Catch missed calls and DMs",
+    "tool": "gohighlevel",
+    "why": "Missed-call text-back plus AI chat that books appointments, so a call during a color service isn't a lost client.",
+    "swaps": {}
+   },
+   {
+    "job": "Make posts and promos",
+    "tool": "canva",
+    "why": "Templates for before/afters, price lists and holiday promos, with AI to write the captions.",
+    "swaps": {}
+   },
+   {
+    "job": "Write replies and captions",
+    "tool": "chatgpt",
+    "why": "Turn rough notes into polite replies, policies and captions in seconds.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "cleaners",
+  "name": "Cleaning businesses",
+  "plural": "cleaning business owners",
+  "intro": "Quotes and scheduling eat your evenings. Automate the booking side first.",
+  "slots": [
+   {
+    "job": "Answer calls and book jobs",
+    "tool": "jobber",
+    "why": "Quoting, scheduling and invoicing in one app, plus an AI receptionist that answers calls and texts 24/7.",
+    "swaps": {
+     "housecallpro": "housecall-pro",
+     "gohighlevel": "gohighlevel"
+    }
+   },
+   {
+    "job": "Write quotes, checklists and replies",
+    "tool": "chatgpt",
+    "why": "Draft cleaning checklists, quote emails and review replies fast.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   },
+   {
+    "job": "Collect reviews and follow up",
+    "tool": "gohighlevel",
+    "why": "Automatic review requests and follow-up texts after each job.",
+    "swaps": {}
+   }
+  ]
+ },
+ {
+  "slug": "realtors",
+  "name": "Real estate agents",
+  "plural": "agents",
+  "intro": "Speed to lead wins listings. Respond instantly, then make content in minutes.",
+  "slots": [
+   {
+    "job": "Respond to every lead fast",
+    "tool": "gohighlevel",
+    "why": "AI chat and texting that replies to new leads in seconds and books showings.",
+    "swaps": {
+     "hubspot": "hubspot"
+    }
+   },
+   {
+    "job": "Write listings and emails",
+    "tool": "chatgpt",
+    "why": "Listing descriptions, market updates and follow-up emails from your notes.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   },
+   {
+    "job": "Make listing videos",
+    "tool": "capcut",
+    "why": "Turn phone clips into captioned Reels and TikToks for each listing.",
+    "swaps": {}
+   }
+  ]
+ },
+ {
+  "slug": "coaches",
+  "name": "Coaches & consultants",
+  "plural": "coaches",
+  "intro": "Your time is the product. Let AI take notes and handle the admin around sessions.",
+  "slots": [
+   {
+    "job": "Book sessions",
+    "tool": "calendly",
+    "why": "Clients book themselves, with reminders that cut no-shows.",
+    "swaps": {
+     "gohighlevel": "gohighlevel",
+     "hubspot": "hubspot"
+    }
+   },
+   {
+    "job": "Take session notes",
+    "tool": "fathom",
+    "why": "Records and summarizes calls so you can be present and send recaps.",
+    "swaps": {
+     "zoom": "zoom",
+     "google": "gemini"
+    }
+   },
+   {
+    "job": "Create content and programs",
+    "tool": "chatgpt",
+    "why": "Turn session themes into posts, emails and worksheets.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "contractors",
+  "name": "Contractors & home services",
+  "plural": "contractors",
+  "intro": "You're on a roof when the phone rings. Fix that first, then speed up estimates.",
+  "slots": [
+   {
+    "job": "Answer calls while you work",
+    "tool": "housecall-pro",
+    "why": "CSR AI answers calls, books jobs and captures leads inside your scheduling app.",
+    "swaps": {
+     "jobber": "jobber",
+     "gohighlevel": "gohighlevel"
+    }
+   },
+   {
+    "job": "Write estimates and scopes",
+    "tool": "chatgpt",
+    "why": "Turn your site notes into clear estimates, scopes of work and change orders.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   },
+   {
+    "job": "Keep the books clean",
+    "tool": "quickbooks",
+    "why": "Accounting AI categorizes transactions and Payments AI chases invoices.",
+    "swaps": {
+     "xero": "xero"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "restaurants",
+  "name": "Restaurants & cafes",
+  "plural": "restaurant owners",
+  "intro": "Margins are thin. Use the AI already in your POS before buying anything new.",
+  "slots": [
+   {
+    "job": "Know what's selling",
+    "tool": "toast",
+    "why": "Toast IQ answers questions about sales, labor and menu performance right in your POS.",
+    "swaps": {
+     "square": "square"
+    }
+   },
+   {
+    "job": "Make menus and promos",
+    "tool": "canva",
+    "why": "Menu boards, specials and social posts from templates.",
+    "swaps": {}
+   },
+   {
+    "job": "Write posts and reply to reviews",
+    "tool": "chatgpt",
+    "why": "Friendly review replies, specials copy and staff messages in seconds.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "online-shops",
+  "name": "Online shops",
+  "plural": "shop owners",
+  "intro": "Product copy, emails and support take the most time. All three have strong AI now.",
+  "slots": [
+   {
+    "job": "Run the store with AI help",
+    "tool": "shopify",
+    "why": "Sidekick helps with product copy, store setup and sales questions.",
+    "swaps": {
+     "wix": "wix",
+     "squarespace": "squarespace"
+    }
+   },
+   {
+    "job": "Email your customers",
+    "tool": "klaviyo",
+    "why": "Email and SMS flows tied to store data, with AI-written campaigns.",
+    "swaps": {
+     "mailchimp": "mailchimp"
+    }
+   },
+   {
+    "job": "Answer support questions",
+    "tool": "tidio",
+    "why": "AI chat answers order and shipping questions 24/7.",
+    "swaps": {}
+   }
+  ]
+ },
+ {
+  "slug": "bookkeepers",
+  "name": "Bookkeepers & accountants",
+  "plural": "bookkeepers",
+  "intro": "AI is already inside the ledger. Use it, then automate client chasing.",
+  "slots": [
+   {
+    "job": "Automate categorization",
+    "tool": "quickbooks",
+    "why": "Accounting AI matches and categorizes transactions and flags issues in reports.",
+    "swaps": {
+     "xero": "xero"
+    }
+   },
+   {
+    "job": "Read long documents",
+    "tool": "claude",
+    "why": "Summarize statements, notices and contracts into plain English for clients.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   },
+   {
+    "job": "Chase missing documents",
+    "tool": "zapier",
+    "why": "Automate reminders and move client uploads into the right folders.",
+    "swaps": {}
+   }
+  ]
+ },
+ {
+  "slug": "fitness-trainers",
+  "name": "Personal trainers & studios",
+  "plural": "trainers",
+  "intro": "Content and client check-ins take the most time. Automate both.",
+  "slots": [
+   {
+    "job": "Book and remind clients",
+    "tool": "calendly",
+    "why": "Self-booking with reminders.",
+    "swaps": {
+     "gohighlevel": "gohighlevel",
+     "square": "square"
+    }
+   },
+   {
+    "job": "Make workout content",
+    "tool": "capcut",
+    "why": "Captioned short videos from your phone clips.",
+    "swaps": {}
+   },
+   {
+    "job": "Write programs and check-ins",
+    "tool": "chatgpt",
+    "why": "Draft meal ideas, weekly check-ins and program outlines to review.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "photographers",
+  "name": "Photographers & creatives",
+  "plural": "photographers",
+  "intro": "Inquiries come in at all hours. Reply fast, then cut editing and admin time.",
+  "slots": [
+   {
+    "job": "Reply to inquiries and book",
+    "tool": "gohighlevel",
+    "why": "Instant replies to inquiries, booking and contract follow-up in one place.",
+    "swaps": {
+     "hubspot": "hubspot"
+    }
+   },
+   {
+    "job": "Build your portfolio site",
+    "tool": "squarespace",
+    "why": "Blueprint AI builds a multi-page portfolio from a few questions.",
+    "swaps": {
+     "wix": "wix"
+    }
+   },
+   {
+    "job": "Write emails and captions",
+    "tool": "chatgpt",
+    "why": "Client prep guides, captions and follow-ups in your voice.",
+    "swaps": {
+     "google": "gemini",
+     "microsoft": "microsoft-copilot"
+    }
+   }
+  ]
+ }
+]
