@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse, after } from "next/server";
-import { allTools } from "@/lib/approved";
-import { all, insert, logError } from "@/lib/store";
+import { allTools, sponsorWeeks } from "@/lib/approved";
+import { insert, logError } from "@/lib/store";
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
   const slug = (await params).slug.toLowerCase().slice(0, 80);
@@ -9,7 +9,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ slug
     const tool = (await allTools()).find((t) => t.slug === slug);
     if (tool) target = tool.affiliate || tool.url;
     else {
-      const sp = (await all("sponsor_weeks")).find((w) => w.slug === slug && w.url);
+      const sp = (await sponsorWeeks()).find((w) => w.slug === slug && w.url);
       if (sp) { target = String(sp.url); kind = "sponsor"; }
     }
   } catch (e) { await logError("go", e, { slug }); }

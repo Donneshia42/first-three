@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
-import { insert, all, logError } from "@/lib/store";
+import { createHash } from "crypto";
+import { insert, getRow, logError } from "@/lib/store";
 import { clean, emailProblem, rateLimited } from "@/lib/guard";
 
 export async function POST(req: NextRequest) {
@@ -13,7 +14,8 @@ export async function POST(req: NextRequest) {
   const email = String(body.email).trim().toLowerCase();
   const source = clean(body.source, 120);
   try {
-    const existing = (await all("signups")).find((r) => r.email === email);
+    const id = createHash("sha256").update(email).digest("hex").slice(0, 24);
+    const existing = await getRow("signups", id);
     if (existing) return NextResponse.json({ ok: true, already: true });
     let resendId: string | null = null; let resendError: string | null = null;
     if (process.env.RESEND_API_KEY && process.env.RESEND_SEGMENT_ID) {
@@ -21,7 +23,7 @@ export async function POST(req: NextRequest) {
       const r = await resend.contacts.create({ email, unsubscribed: false, segments: [{ id: process.env.RESEND_SEGMENT_ID }] });
       if (r.error) { resendError = r.error.message; await logError("signup-resend", r.error.message); } else resendId = r.data?.id || null;
     } else resendError = "resend not configured";
-    await insert("signups", { email, source, resend_id: resendId, resend_error: resendError });
+    await insert("signups", { email, source, resend_id: resendId, resend_error: resendError }, undefined, id);
     return NextResponse.json({ ok: true });
   } catch (e) {
     await logError("signup", e);

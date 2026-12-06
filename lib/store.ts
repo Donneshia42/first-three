@@ -40,7 +40,7 @@ export async function insert(table: TableName | "tools" | "stacks" | "builtin_fe
   return row;
 }
 
-async function readBlob(pathname: string): Promise<Row | null> {
+export async function readBlob(pathname: string): Promise<Row | null> {
   const r = await get(pathname, { access: "private", useCache: false });
   if (!r || r.statusCode !== 200) return null;
   return JSON.parse(await new Response(r.stream).text());
@@ -99,11 +99,12 @@ export async function recordPageview(path: string) {
   pvBuf[path] = (pvBuf[path] || 0) + 1;
   pvCount++;
   if (!pvFirst) pvFirst = Date.now();
-  if (pvCount >= 15 || Date.now() - pvFirst > 5 * 60_000) {
+  if (pvCount >= 10 || Date.now() - pvFirst > 3 * 60_000) {
     const counts = { ...pvBuf };
     for (const k of Object.keys(pvBuf)) delete pvBuf[k];
     pvCount = 0; pvFirst = 0;
-    await insert("pageviews", { counts });
+    const n = Object.values(counts).reduce((a, b) => a + b, 0);
+    await insert("pageviews", { counts }, undefined, `${newId()}__n${n}`);
   }
 }
 export function pendingPageviews() { return { ...pvBuf }; }
@@ -131,4 +132,20 @@ export async function remove(table: TableName, id: string) {
   if (backend !== "blob") return false;
   await del(`db/${table}/${id}.json`);
   return true;
+}
+
+// Cheap public stats: Postgres count queries, or Blob list() only (no per-row reads) to stay inside Hobby limits.
+export async function quickStats(days = 30): Promise<{ views: number; subs: number }> {
+  const since = new Date(Date.now() - days * 864e5);
+  if (sql) {
+    await ensureSchema();
+    const v = (await sql.query(`select count(*)::int as n from pageviews where created_at >= $1`, [since.toISOString()])) as { n: number }[];
+    const s = (await sql.query(`select count(*)::int as n from signups`)) as { n: number }[];
+    return { views: v[0]?.n || 0, subs: s[0]?.n || 0 };
+  }
+  if (backend !== "blob") return { views: 0, subs: 0 };
+  const listAll = async (prefix: string) => { const out: { pathname: string; uploadedAt: Date }[] = []; let cursor: string | undefined; do { const r = await list({ prefix, cursor, limit: 1000 }); out.push(...r.blobs); cursor = r.hasMore ? r.cursor : undefined; } while (cursor); return out; };
+  const [pv, su] = await Promise.all([listAll("db/pageviews/"), listAll("db/signups/")]);
+  const views = pv.filter((b) => new Date(b.uploadedAt) >= since).reduce((a, b) => a + Number(/__n(\d+)\.json$/.exec(b.pathname)?.[1] || 0), 0);
+  return { views, subs: su.length };
 }
