@@ -9,7 +9,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: "First Three: your first 3 AI tools, picked for your business", template: "%s | First Three" },
   description: "Pick your business type and the apps you already use. Get a 3-tool AI starter stack and see the AI features already hiding in your apps, so you don't pay twice.",
-  openGraph: { siteName: "First Three", type: "website" },
+  alternates: { canonical: "/" },
+  openGraph: { siteName: "First Three", type: "website", url: "/" },
   twitter: { card: "summary_large_image" },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#1f6f5c" };

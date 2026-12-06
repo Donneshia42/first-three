@@ -16,7 +16,7 @@ export const APPS = appsJson as App[];
 export const SITE = {
   name: "First Three",
   tagline: "Your first 3 AI tools, picked for your kind of business.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
+  url: process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "development" ? "https://firstthreeai.com" : process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
 };
 export const appName = (k: string) => APPS.find((a) => a.key === k)?.name || k;
 export const toolBySlug = (s: string) => TOOLS.find((t) => t.slug === s);
